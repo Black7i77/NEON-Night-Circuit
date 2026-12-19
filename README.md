@@ -43,3 +43,6 @@ A self-built APK signed with a different key will not update that APK in-place.
 Run `node tests/test-core.cjs` from this project directory to exercise the core game simulation.
 The original build passed deterministic game simulation tests, menu and gameplay interaction tests in headless Chromium, Android APK signature and alignment verification. The actual Android device hardware/audio/haptic behavior has not been tested on a physical phone.
 
+## Licence
+
+Original code and documentation are [source-available under the NEON-Night-Circuit Non-Commercial Licence 1.0](LICENSE). Free personal and educational use, modification and sharing are permitted for non-commercial purposes with attribution. Commercial use, including resale and internal business use, requires prior written permission. Third-party terms and earlier grants remain in force. [Previous licence](https://github.com/Black7i77/NEON-Night-Circuit/blob/8e7e6f1e3c8c114fd5e7fae7a61a348a94e9a776/LICENSE). See [licensing details](LICENSING.md).
